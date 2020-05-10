@@ -38,7 +38,7 @@ After this, your script's namespace will contain the `Hooker` object and a set o
 def OnMidiMsg(event):
     print("Installed under Hooker.OnMidiMsg based on the function name")
     
-@Hooker.OnMidiIn
+@Hooker.OnMidiIn.attach
 def someOtherFunction(event):
     print("Installed under Hooker.OnMidiIn")
 ```
