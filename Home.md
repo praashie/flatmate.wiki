@@ -10,7 +10,7 @@ If you know your way around Git, you can simply deploy some symbolic links from 
 
 * control - handle CC controls as named objects
 * event - wrappers for accessing RECEvent controls (mixer, plugin parameters etc.)
-* flags - see which **PME/TLC/HW_Dirty/UF/GT** flags are present
+* [flags](https://github.com/praashie/flatmate/wiki/Module:-flags) - see which **PME/TLC/HW_Dirty/UF/GT** flags are present
 * hooker - extend your script with other scripts and snippets by chaining function calls together
 * midi - helper functions for sending MIDI messages
 * mixer - helpers for controlling mixer tracks
