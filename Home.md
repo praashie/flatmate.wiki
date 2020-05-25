@@ -13,6 +13,7 @@ If you know your way around Git, you can simply deploy some symbolic links from 
 * flags - see which **PME/TLC/HW_Dirty/UF/GT** flags are present
 * hooker - extend your script with other scripts and snippets by chaining function calls together
 * midi - helper functions for sending MIDI messages
+* mixer - helpers for controlling mixer tracks
 * snippets - small, reusable modules to be attached with **hooker**
 
 # Tutorial
